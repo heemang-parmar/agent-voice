@@ -33,5 +33,13 @@
     "prettier": "^3.9.6",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.69.0"
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.94.0",
+    "react-icons": "^5.7.0",
+    "tailwind-merge": "^3.7.3"
   }
 }
