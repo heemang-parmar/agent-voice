@@ -22,7 +22,10 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {children}
+        {/* Badge off on purpose. Keep the name productos-badge.js here, or ProductOS adds it back. */}
+      </body>
     </html>
   );
 }
